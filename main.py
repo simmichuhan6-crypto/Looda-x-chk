@@ -128,12 +128,12 @@ from split import (
 # BOT CONFIGURATION
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-BOT_TOKEN = "9277555121:AAFckbBXtdpBZWMHoH7KcTCgESxz61dyns0"
+BOT_TOKEN = "8956609142:AAG1tIDq9HzYt9jVEuaffkpkXYT-4qHjVqs"
 
 START_IMAGE_URL     = "https://i.ibb.co/0ySTn3GZ/photo-AQAD-RZr-G7-Ha-IVR.jpg"
 #BCcode full link
 LOG_CHANNEL_ID      = -1005842947914
-BOT_LINK            = "http://t.me/ZENITH_X_CHK_BOT"
+BOT_LINK            = "http://t.me/careless_chk_bot"
 REQUIRED_CHANNEL_ID = -1005842947914
 REQUIRED_GROUP_ID   = -1006060352182
 REQUIRED_GROUP2_ID  =-1003759754541
